@@ -1,40 +1,21 @@
 # Project plan
+## Ella Lindgren, Genome analysis 
 
 ## Aim
-* What is the aim of your project? What question(s) do you want to answer with your
-research
-The aim of the project is to...
-bioinf tools, what it means - recreate study with assembly etc. the goal of the study: stress response in mosses, specifically heat repsonse
-The aim of this project is to understand bioinformatic tools and methods for analysis of sequence data. This will be achieved by repeating the bioinformatic work done in the paper chosen. The goal is not to replicate this study exactly - alternative softwares and algorithms can be used. Finally, the biological conclusions drawn from the computer work should be evaluated. 
-
-I have chosen paper 2, "Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses".  
-
-a lot of other goals of the project: 
-Get a feel about the data
-○ Genomic
-○ Expression
-● Get to understand and run the genome analyses
-● Get to know the tools
-● Re-evaluate their biological conclusions
-● Freedom to adapt the analyses to own interests
-● Gain experience for you own projects
-● Troubleshoot and experience the struggle of real
-bioinformatics
+The aim of this project is to practice common bioinformatic studies such as genome assembly and gene expression analyses. This is done by repeating the bioinformatic analysis from the paper "Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses", which strived to provide valuable insigths into heat tolerance mechanism as well as evolution of resilient plants. However, the goal is not to replicate this study exactly, alternative softwares and algorithms can be used. Finally, the biological conclusions drawn from the computer work should be evaluated. 
 
 ## Scope
+There are six main steps of the bioinformatic analysis, starting with reads preprocessing. The reads quality control will be done using the software FastQC and the short reads preprocessing will be executed with Trimmomatic. The DNA assembly begins with genome assembling of Nanopore reads (using Canu software). The assembly is then polished with Illumina reads (using Pilon software). In the forth step, BUSCO and Quast softwares are utilised to evaluate the assembly. Then, BREAKER is used for structural annotation and EggNOGmapper for functional annotation. Finally, a differential expression analysis is carried out. This requires with RNA-seq mapping, done with STAR software, and read counting, done with featureCounts. The expression analyses are then run with DESeq2 software. 
 
-● What type of analyses will you perform in order to answer these questions? And in
-which order? Which softwares will you use? Are there any time bottlenecks? If so, can
-you identify any analyses that will require longer times?
 
-here basic analyses + software. time bottlenecks estimated time table furtherst down in in manual
-Basic analyses: dom här sakerna ska man göra, skriv om dem lite samt vilken software man använder i varje, anv rubrikerna i 
--	Reads preprocessing: trimming + quality check (before and after)
--	Genome assembly of Nanopore reads.
--	Polish the assembly with Illumina reads.
--	Assembly quality assessment with, use Busco and Quast.
--	Structural and functional annotation. use breaker
--	Differential expression analysis (including different comparisons), use DESeq2 
+| Main step | Description | Softwares used |
+|-----------|-------------|----------------|
+| 1: Reads preprocessing | Clean and trim raw reads | FastQC, Trimmomatic |
+| 2: Genome assembly | Assemble genome from reads | Canu |
+| 3: Polish of assembly | Correct assembly errors | Pilon |
+| 4: Assembly evaluation | Assess assembly quality | BUSCO, Quast |
+| 5: Annotation | Identify genes and functions | BRAKER, EggNOG-mapper |
+| 6: Expression analysis | Analyze gene expression | STAR, featureCounts, DESeq2 |
 
 ## Time frame
 ● What is the time frame for your project? Can you define some time checkpoints for
