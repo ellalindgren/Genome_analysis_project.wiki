@@ -1,10 +1,10 @@
 # Project plan
-## Ella Lindgren, Genome analysis 
+## Ella Lindgren
 
 
 ## Project overview
 ### Aim
-The aim of this project is to practice common bioinformatic methods such as genome assembly and gene expression analyses. This is done by repeating the bioinformatic analyses from the paper "Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses", which aimed to produce a chromosome-level genome assembly of N. japonicum to provide valuable insigths into heat tolerance mechanism as well as evolution of resilient plants. However, the goal is not to replicate this study exactly, alternative softwares and algorithms can be used. Finally, biological conclusions should be evaluated from the computer work.
+The aim of this project is to practice common bioinformatic methods, such as genome assembly and gene expression analyses. This is achieved by repeating the bioinformatic analyses from the paper "Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses". That study aimed to produce a chromosome-level genome assembly of N. japonicum to provide valuable insights into heat tolerance mechanisms as well as evolution of resilient plants. However, the goal is not to replicate this study exactly; alternative software and algorithms may be used. Finally, biological conclusions regarding heat tolerance mechanisms and evolution of resilient plants will be evaluated based on the computational results. 
 
 ### Data and samples
 There are four main types of data used for the bioinformatic work.
@@ -19,7 +19,7 @@ There are four main types of data used for the bioinformatic work.
 Samples were collected from gametophyte stage of moss N. japonicum. 
 
 ## Analyses and softwares
-There are six main steps of the bioinformatic analysis, starting with reads preprocessing. The reads quality control will be done using the software FastQC and the short reads preprocessing will be executed with Trimmomatic. The DNA assembly begins with genome assembling of Nanopore reads (using Canu software). The assembly is then polished with Illumina reads (using Pilon software). In the forth step, BUSCO and Quast softwares are utilised to evaluate the assembly. Then, BREAKER is used for structural annotation and EggNOGmapper for functional annotation. Finally, a differential expression analysis is carried out. This requires with RNA-seq mapping, done with STAR software, and read counting, done with featureCounts. The expression analyses are then run with DESeq2 software. 
+The bioinformatic analysis consists of six main steps, beginning with reads preprocessing. Quality control of the reads will be performed using FastQC while the short read preprocessing will be executed with Trimmomatic. The genome assembly starts with assembly of Nanopore reads using the Canu software. The assembly is then polished with Illumina reads using Pilon. In the fourth step, BUSCO and Quast are utilised to evaluate the assembly. BREAKER is then used for structural annotation, and EggNOGmapper for functional annotation. Finally, a differential expression analysis is carried out. This involves RNA-seq mapping with STAR and read counting with featureCounts. The expression analysis is then performed with DESeq2 software. 
 
 | Main step | Description | Softwares used |
 |-----------|-------------|----------------|
@@ -45,6 +45,3 @@ The analyses using Canu, Pilon, BREAKER, EggNOGmapper, and featureCounts are exp
 
 ## Data management plan
 The working directory will be structured as a tree, which the three main subfolders data, analyses and code. Since the working directory storage amount is limited (32 GB), actions will be taken to keep it to a minimum. For example, raw data files will be accessed using symbolic links and large files (such as FASTQ) will be stored in a compressed form. Metadata will be saved in a .csv file. 
-
-
-
