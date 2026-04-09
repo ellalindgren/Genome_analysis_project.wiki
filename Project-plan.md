@@ -1,13 +1,25 @@
 # Project plan
 ## Ella Lindgren, Genome analysis 
 
-## Aim
-The aim of this project is to practice common bioinformatic studies such as genome assembly and gene expression analyses. This is done by repeating the bioinformatic analyses from the paper "Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses", which aimed to produce a chromosome-level genome assembly of N. japonicum to provide valuable insigths into heat tolerance mechanism as well as evolution of resilient plants. However, the goal is not to replicate this study exactly, alternative softwares and algorithms can be used. Finally, the biological conclusions drawn from the computer work should be evaluated. 
 
+## Project overview
+### Aim
+The aim of this project is to practice common bioinformatic methods such as genome assembly and gene expression analyses. This is done by repeating the bioinformatic analyses from the paper "Chromosome-level genome assembly of Niphotrichum japonicum provides new insights into heat stress responses in mosses", which aimed to produce a chromosome-level genome assembly of N. japonicum to provide valuable insigths into heat tolerance mechanism as well as evolution of resilient plants. However, the goal is not to replicate this study exactly, alternative softwares and algorithms can be used. Finally, biological conclusions should be evaluated from the computer work.
 
-## Scope
+### Data and samples
+There are four main types of data used for the bioinformatic work.
+
+ Data type | Read type | Used in |
+|-----------|-------------|----------------|
+| DNA data| Nanopore (long reads)| Initial assembly |
+| DNA data| Illumina (short reads)| Assembly polish|
+| Hi-C data| Illumina (short reads) | Scaffolding |
+| RNA-seq data | Illumina (short reads)| Differential expression |
+
+Samples were collected from gametophyte stage of moss N. japonicum. 
+
+## Analyses and softwares
 There are six main steps of the bioinformatic analysis, starting with reads preprocessing. The reads quality control will be done using the software FastQC and the short reads preprocessing will be executed with Trimmomatic. The DNA assembly begins with genome assembling of Nanopore reads (using Canu software). The assembly is then polished with Illumina reads (using Pilon software). In the forth step, BUSCO and Quast softwares are utilised to evaluate the assembly. Then, BREAKER is used for structural annotation and EggNOGmapper for functional annotation. Finally, a differential expression analysis is carried out. This requires with RNA-seq mapping, done with STAR software, and read counting, done with featureCounts. The expression analyses are then run with DESeq2 software. 
-
 
 | Main step | Description | Softwares used |
 |-----------|-------------|----------------|
@@ -22,7 +34,6 @@ The analyses using Canu, Pilon, BREAKER, EggNOGmapper, and featureCounts are exp
 
 ## Time frame and deadlines
 
-
 | Deadlines | Date |
 |-----------|-------------
 | 1: Genome assembly | 16/4
@@ -32,20 +43,8 @@ The analyses using Canu, Pilon, BREAKER, EggNOGmapper, and featureCounts are exp
 | 5: Wiki page | 22/5 
 
 
-## Data
-● What types of data will you be handling? How much space do you need in order to
-store the data? (You might not know that in advance, but pay attention to this as you
-work and manage your available space!)
+## Data management plan
+The working directory will be structured as a tree, which the three main subfolders data, analyses and code. Since the working directory storage amount is limited (32 GB), actions will be taken to keep it to a minimum. For example, raw data files will be accessed using symbolic links and large files (such as FASTQ) will be stored in a compressed form. Metadata will be saved in a .csv file. 
 
-long reads, short reads, hi c. 2 reads respectively. every folder (?) have 32 gb limit, work clean and remove stuff not needed
-Data: we have illumina reads, nanopore reads and HiC reads. This is raw data. 
-
-## Data organization
-
-● How will you organise your data? (see “Project Organization”)
-one folder for data and one for code, use dates 
-Do the table in the intro pp for metadata. describe the oranisation at p 7 in manual
-
-kolla i pp från intro, timeplan, och 
 
 
