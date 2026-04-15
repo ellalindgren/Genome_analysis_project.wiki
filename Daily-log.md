@@ -6,7 +6,7 @@
 
 14/4: Continued with FastQC quality analysis. Then I did the trimming, and ran FastQC again. 
 
-15/5: I started with the assembly. I also updated the .gitignore file and pushed my work to  Github. 
+15/5: I did the assembly. I also updated the .gitignore file and pushed my work to  Github. 
 
 
 
