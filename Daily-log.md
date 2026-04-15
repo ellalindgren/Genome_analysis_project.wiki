@@ -4,6 +4,9 @@
 
 13/4: Started organising my repository, made soft links to the raw data, created a .gitignore file containing the raw data folder. I started the FastQC analysis on chromosome 3 data. 
 
-14/4: Continued with FastQC quality analysis. Started the Trimmomatic analysis. 
+14/4: Continued with FastQC quality analysis. Then I did the trimming, and ran FastQC again. 
+
+15/5: I started with the assembly. I also updated the .gitignore file and pushed my work to  Github. 
+
 
 
