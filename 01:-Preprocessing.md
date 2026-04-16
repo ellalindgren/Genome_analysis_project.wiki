@@ -3,7 +3,7 @@
 Before starting the project, the repository was structured into separate folders for code, analyses, and data. Raw data was accessed using softlinks to optimize storage. The project was integrated with GitHub for version control, and a .gitignore file was configured to exclude raw data and large files, ensuring the repository remained within GitHub’s storage constraints.
 
 ## Quality control prior trimming
-The first step of the bioinformatic work was to assess the quality of the Illumina and Hi-C chromosome 3 reads using the software FastQC. A .sh script was submitted to UPPMAX (using 2 cores). 
+Before using the data for analyses, it is recommended to asses its quality so that low-quality data or remaining adapters can be removed prior analysis. Thus, quality control of the Illumina and Hi-C chromosome 3 reads using the software FastQC was done. The report obtained from the FastQC analysis was analysed. 
 
 
 ### Illumina reads
@@ -64,9 +64,47 @@ As seen in Figures a) and c), the adapter content is almost at zero, indicating 
 
 The Hi-C reports showed great quality of the reads. The adapter content (Figure a) and c) is very low, and the per base sequence quality greater than 28 for both reads (Figure b) and d)). 
 
+Quality assessment of the Nanopore reads was executed using FastQC, but this job failed several times and no report was produced. This is however expected, since FastQC is an algorithm designed for short reads (Nanopore reads are long reads). Even if a report would have been produced, its reliability is uncertain if the algorithm is adapted for other applications. 
+
 ## Trimming
-Although the Illumina reads were of decent quality, they were trimmed to remove lower-quality regions towards the end and possible adapter fragments. The trimming was done using the Trimmomatic software. 
+Although the Illumina reads were of decent quality from start, they were trimmed to remove lower-quality regions towards the end and possible adapter fragments. This was done to avoid downstream problems. The trimming was done using the Trimmomatic software. 
 
 
 ## Quality control post trimming
-discuss results 
+A second quality assessment of the Illumina reads was done after trimming to evaluate its impact. 
+
+<img width="1110" height="600" alt="illumina_R1_adapter_POST" src="https://github.com/user-attachments/assets/ba48c394-cdc1-4dd4-86a0-604acd58fe54" />
+
+<img width="800" height="600" alt="illumina_R1_perbase_POST" src="https://github.com/user-attachments/assets/976fd1fe-01a4-4bfc-a8e8-4b911d06c2c6" />
+
+<img width="1110" height="600" alt="illumina_R2_adapter_POST" src="https://github.com/user-attachments/assets/db36eecb-8216-4985-b131-51ef114c2a20" />
+
+<img width="800" height="600" alt="illumina_R2_perbase_POST" src="https://github.com/user-attachments/assets/8329a991-5ec3-4968-8fb6-c6137746ed4f" />
+
+
+
+
+<table>
+  <tr>
+    <td align="center">
+      <img width="500" alt="illumina_R1_adapter_POST" src="https://github.com/user-attachments/assets/7faa4081-3183-4478-a1c6-cf049e21f6a3" />
+      <br/><b>(a) Illumina R1 adapter content post trimming</b>
+    </td>
+    <td align="center">
+      <img width="500" alt="illumina_R1_perbase_POST" src="https://github.com/user-attachments/assets/976fd1fe-01a4-4bfc-a8e8-4b911d06c2c6"/>
+      <br/><b>(b) Illumina R1 per base sequence quality post trimming</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img width="500" alt="illumina_R2_adapter_POST" src="https://github.com/user-attachments/assets/db36eecb-8216-4985-b131-51ef114c2a20" />
+      <br/><b>(c) Illumina R2 adapter content post trimming</b>
+    </td>
+    <td align="center">
+      <img width="500" alt="illumina_R2_perbase_POST" src="https://github.com/user-attachments/assets/8329a991-5ec3-4968-8fb6-c6137746ed4f"/>
+      <br/><b>(d) Illumina R2 per base sequence quality post trimming</b>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><i>Figure 1: Results from FastQC report of Illumina reads post trimming.</i></p>
