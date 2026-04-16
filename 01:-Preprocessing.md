@@ -5,19 +5,26 @@ Before starting the project, the repository was structured into separate folders
 ## Quality control prior trimming
 The first step of the bioinformatic work was to assess the quality of the Illumina and Hi-C chromosome 3 reads using the software FastQC. A .sh script was submitted to UPPMAX (using 2 cores). 
 
-
 <table>
   <tr>
-    <td><img src="
-<img width="1110" height="600" alt="hic_R1_adapter" src="https://github.com/user-attachments/assets/d26a85fc-9d48-4c14-ae47-000d89e5fc2a" />
-" alt="Subfig A"/><br/><b>(a) Description A</b></td>
-    <td><img src="
-<img width="800" height="600" alt="hic_R1_perbase" src="https://github.com/user-attachments/assets/5a0a0533-cf35-4128-86e8-4ba6d574e6d1" />
-" alt="Subfig B"/><br/><b>(b) Description B</b></td>
+    <td align="center">
+      <img width="500" alt="hic_R1_adapter" src="https://github.com/user-attachments/assets/d26a85fc-9d48-4c14-ae47-000d89e5fc2a" />
+      <br/><b>(a) Description A</b>
+    </td>
+    <td align="center">
+      <img width="500" alt="hic_R1_perbase" src="https://github.com/user-attachments/assets/5a0a0533-cf35-4128-86e8-4ba6d574e6d1" />
+      <br/><b>(b) Description B</b>
+    </td>
   </tr>
   <tr>
-    <td><img src="URL3" alt="Subfig C"/><br/><b>(c) Description C</b></td>
-    <td><img src="URL4" alt="Subfig D"/><br/><b>(d) Description D</b></td>
+    <td align="center">
+      <img width="500" alt="hic_R2_adapter" src="https://github.com/user-attachments/assets/ca02c61f-6990-4780-b477-9155ca62d90f" />
+      <br/><b>(c) Description C</b>
+    </td>
+    <td align="center">
+      <img width="500" alt="hic_R2_perbase" src="https://github.com/user-attachments/assets/ce5d7fb9-5885-49f3-9a33-76e9446fe8ee" />
+      <br/><b>(d) Description D</b>
+    </td>
   </tr>
 </table>
 
