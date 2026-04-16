@@ -73,16 +73,6 @@ Although the Illumina reads were of decent quality from start, they were trimmed
 ## Quality control post trimming
 A second quality assessment of the Illumina reads was done after trimming to evaluate its impact. 
 
-<img width="1110" height="600" alt="illumina_R1_adapter_POST" src="https://github.com/user-attachments/assets/ba48c394-cdc1-4dd4-86a0-604acd58fe54" />
-
-<img width="800" height="600" alt="illumina_R1_perbase_POST" src="https://github.com/user-attachments/assets/976fd1fe-01a4-4bfc-a8e8-4b911d06c2c6" />
-
-<img width="1110" height="600" alt="illumina_R2_adapter_POST" src="https://github.com/user-attachments/assets/db36eecb-8216-4985-b131-51ef114c2a20" />
-
-<img width="800" height="600" alt="illumina_R2_perbase_POST" src="https://github.com/user-attachments/assets/8329a991-5ec3-4968-8fb6-c6137746ed4f" />
-
-
-
 
 <table>
   <tr>
