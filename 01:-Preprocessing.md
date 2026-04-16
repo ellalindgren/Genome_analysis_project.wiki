@@ -6,22 +6,22 @@ Before starting the project, the repository was structured into separate folders
 The first step of the bioinformatic work was to assess the quality of the Illumina and Hi-C chromosome 3 reads using the software FastQC. A .sh script was submitted to UPPMAX (using 2 cores). 
 
 
-Illumina: 
+### Illumina reads
 <table>
   <tr>
     <td align="center">
       <img width="500" alt="illumina_R1_adapter" src="https://github.com/user-attachments/assets/7faa4081-3183-4478-a1c6-cf049e21f6a3" />
-      <br/><b>(a) Description Illumina R1 adapter content</b>
+      <br/><b>(a) Illumina R1 adapter content</b>
     </td>
     <td align="center">
       <img width="500" alt="illumina_R1_perbase" src="https://github.com/user-attachments/assets/f1a2363e-36ca-437b-b7a2-ef79a24399f9"/>
-      <br/><b>(b) Description Illumina R1 per base sequence quality</b>
+      <br/><b>(b) Illumina R1 per base sequence quality</b>
     </td>
   </tr>
   <tr>
     <td align="center">
       <img width="500" alt="illumina_R2_adapter" src="https://github.com/user-attachments/assets/78b575d4-b9b0-40db-8ef0-3a85999be654" />
-      <br/><b>(c) Description Illumina R2 adapter content</b>
+      <br/><b>(c) Illumina R2 adapter content</b>
     </td>
     <td align="center">
       <img width="500" alt="illumina_R2_perbase" src="https://github.com/user-attachments/assets/dcfbbb05-b89c-4966-889a-89f9e881a365"/>
@@ -34,7 +34,7 @@ Illumina:
 
 
 
-HiC: 
+### Hi-C reads
 
 <table>
   <tr>
