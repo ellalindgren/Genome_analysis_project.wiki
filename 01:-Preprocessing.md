@@ -60,7 +60,7 @@ As seen in Figures a) and c), the adapter content is almost at zero, indicating 
   </tr>
 </table>
 
-<p align="center"><i>Figure 1: Results from FastQC report of Hi-C reads.</i></p>
+<p align="center"><i>Figure 2: Results from FastQC report of Hi-C reads.</i></p>
 
 The Hi-C reports showed great quality of the reads. The adapter content (Figure a) and c) is very low, and the per base sequence quality greater than 28 for both reads (Figure b) and d)). 
 
@@ -97,4 +97,4 @@ A second quality assessment of the Illumina reads was done after trimming to eva
   </tr>
 </table>
 
-<p align="center"><i>Figure 1: Results from FastQC report of Illumina reads post trimming.</i></p>
+<p align="center"><i>Figure 3: Results from FastQC report of Illumina reads post trimming.</i></p>
