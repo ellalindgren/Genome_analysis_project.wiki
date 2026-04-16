@@ -32,7 +32,7 @@ Before using the data for analyses, it is recommended to asses its quality so th
 
 <p align="center"><i>Figure 1: Results from FastQC report of Illumina reads.</i></p>
 
-As seen in Figures 1a) and 1c), the adapter content is almost at zero, indicating that reads are of high quality and of the reported size (150 bps. If the reads were shorter, the adapter content would show in the plot). Figures 1b) and 1d) show the per base sequence quality for read 1 (R1) and read 2 (R2). Both reads are of good quality, even though the quality decreases towards the end of the read. This pattern is however expected for Illumina reads, since errors are amplified along the sequence. Ideally, the Phred score on the y-axis should be greater than 28 (green area).
+As seen in Figures 1a and 1c, the adapter content is almost at zero, indicating that reads are of high quality and of the reported size (150 bps. If the reads were shorter, the adapter content would show in the plot). Figures 1b and 1d show the per base sequence quality for read 1 (R1) and read 2 (R2). Both reads are of good quality, even though the quality decreases towards the end of the read. This pattern is however expected for Illumina reads, since errors are amplified along the sequence. Ideally, the Phred score on the y-axis should be greater than 28 (green area).
 
 
 ### Hi-C reads
@@ -62,16 +62,18 @@ As seen in Figures 1a) and 1c), the adapter content is almost at zero, indicatin
 
 <p align="center"><i>Figure 2: Results from FastQC report of Hi-C reads.</i></p>
 
-The Hi-C reports showed great quality of the reads. The adapter content (Figure 2a) and 2c) is very low, and the per base sequence quality greater than 28 for both reads (Figure 2b) and 2d)). 
+The Hi-C reports showed great quality of the reads. The adapter content (Figure 2a and 2c is very low, and the per base sequence quality greater than 28 for both reads (Figure 2b and 2d). 
 
 Quality assessment of the Nanopore reads was executed using FastQC, but this job failed several times and no report was produced. This is however expected, since FastQC is an algorithm designed for short reads (Nanopore reads are long reads). Even if a report would have been produced, its reliability is uncertain if the algorithm is adapted for other applications. 
 
 ## Trimming
 Although the Illumina reads were of high quality from start, they were trimmed to remove lower-quality regions towards the end and possible adapter fragments. This was done to avoid downstream problems. The trimming was done using the Trimmomatic software. 
 
++ write about trimming settings and trimming results 
+
 
 ## Quality control post trimming
-A second quality assessment of the Illumina reads was done with FastQC after trimming to evaluate its impact. As seen in Figure 3a) and 3c) the adapter content is, as expected, still at very low levels. Figure 3b) and 3d) show that both reads obtain high-quality per base scores. The plots are very similar Figure 1b) and 1d), suggesting that the read quality was already optimized to prior trimming. Hence, this FastQC analysis indicate that the trimmed reads are ready to be used in the genome assembly. 
+A second quality assessment of the Illumina reads was done with FastQC after trimming to evaluate impact. As shown in Figure 3a and 3c, the adapter content remains at very low levels, as expected. Figure 3b and 3d demonstrate that both reads maintained high-quality per base scores. These plots are very similar Figure 1b and 1d, suggesting that read quality was already high to prior trimming. Consequently, this FastQC analysis indicates that the trimmed reads are ready for use in the genome assembly. 
 
 
 <table>
