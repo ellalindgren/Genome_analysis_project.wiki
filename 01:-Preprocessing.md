@@ -32,6 +32,7 @@ The first step of the bioinformatic work was to assess the quality of the Illumi
 
 <p align="center"><i>Figure 1: Results from FastQC report of Illumina reads.</i></p>
 
+As seen in Figures a) and c), the adapter content is almost at zero, indicating that reads are of high quality and of the reported size (150 bps. If the reads were shorter, the adapter content would show in the plot). Figures b) and d) show the per base sequence quality for read 1 (R1) and read 2 (R2). Both reads are of good quality, even though the quality decreases towards the end of the read. This pattern is however expected for Illumina reads, since errors are amplified along the sequence. Ideally, the Phred score on the y-axis should be greater than 28 (green area).
 
 
 ### Hi-C reads
@@ -61,7 +62,11 @@ The first step of the bioinformatic work was to assess the quality of the Illumi
 
 <p align="center"><i>Figure 1: Results from FastQC report of Hi-C reads.</i></p>
 
+The Hi-C reports showed great quality of the reads. The adapter content (Figure a) and c) is very low, and the per base sequence quality greater than 28 for both reads (Figure b) and d)). 
+
 ## Trimming
+Although the Illumina reads were of decent quality, they were trimmed to remove lower-quality regions towards the end and possible adapter fragments. The trimming was done using the Trimmomatic software. 
+
 
 ## Quality control post trimming
 discuss results 
