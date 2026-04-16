@@ -6,7 +6,10 @@
 
 14/4: Continued with FastQC quality analysis. Then I did the trimming, and ran FastQC again. 
 
-15/5: I did the assembly. I also updated the .gitignore file and pushed my work to  Github. 
+15/5: Did the assembly. I also updated the .gitignore file and pushed my work to  Github. 
+
+16/4: Wrote the 01_Preprocessing wiki. I could not push any jobs to UPPMAX since this server was down.
+
 
 
 
