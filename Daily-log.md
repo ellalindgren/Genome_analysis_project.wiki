@@ -10,6 +10,7 @@
 
 16/4: Wrote the 01_Preprocessing wiki. I could not push any jobs to UPPMAX since this server was down.
 
+17/4: Wrote the script for the polishing with Pilon and submitted it as a batch job. 
 
 
 
