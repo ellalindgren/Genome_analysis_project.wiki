@@ -71,6 +71,7 @@ Although the Illumina reads were of high quality from start, they were trimmed t
 
 
 The Illumina short-read data was filtered to remove low-quality bases and short fragments. The high survival rate indicates excellent library quality.
+
 Table 1. Trimming results summary
 
 | Category | Read Count | Percentage |
@@ -85,7 +86,6 @@ The result in Table 1 confirms the FastQC plots: the DNA reads are of high quali
 
 
 ## Quality control post trimming
-A second quality assessment of the Illumina reads was done with FastQC after trimming to evaluate impact. As shown in Figure 3a and 3c, the adapter content remains at very low levels, as expected. Figure 3b and 3d demonstrate that both reads maintained high-quality per base scores. These plots are very similar Figure 1b and 1d, suggesting that read quality was already high to prior trimming. Consequently, this FastQC analysis indicates that the trimmed reads are ready for use in the genome assembly. 
 
 
 <table>
@@ -112,3 +112,4 @@ A second quality assessment of the Illumina reads was done with FastQC after tri
 </table>
 
 <p align="center"><i>Figure 3: Results from FastQC report of Illumina reads post trimming.</i></p>
+A second quality assessment of the Illumina reads was done with FastQC after trimming to evaluate impact. As shown in Figure 3a and 3c, the adapter content remains at very low levels, as expected. Figure 3b and 3d demonstrate that both reads maintained high-quality per base scores. These plots are very similar Figure 1b and 1d, suggesting that read quality was already high to prior trimming. Consequently, this FastQC analysis indicates that the trimmed reads are ready for use in the genome assembly. 
