@@ -67,9 +67,22 @@ The Hi-C reports showed great quality of the reads. The adapter content (Figure 
 Quality assessment of the Nanopore reads was executed using FastQC, but this job failed several times and no report was produced. This is however expected, since FastQC is an algorithm designed for short reads (Nanopore reads are long reads). Even if a report would have been produced, its reliability is uncertain if the algorithm is adapted for other applications. 
 
 ## Trimming
-Although the Illumina reads were of high quality from start, they were trimmed to remove lower-quality regions towards the end and possible adapter fragments. This was done to avoid downstream problems. The trimming was done using the Trimmomatic software. 
+Although the Illumina reads were of high quality from start, they were trimmed to remove lower-quality regions towards the end and possible adapter fragments. The trimming was done using the Trimmomatic software. 
 
-+ write about trimming settings and trimming results 
+
+The Illumina short-read data was filtered to remove low-quality bases and short fragments. The high survival rate indicates excellent library quality.
+Table 1. Trimming results summary
+
+| Category | Read Count | Percentage |
+| :--- | :---: | :---: |
+| **Input Read Pairs** | 20,979,851 | 100.00% |
+| **Both Surviving (Paired)** | 20,737,992 | 98.85% |
+| **Forward Only Surviving** | 147,044 | 0.70% |
+| **Reverse Only Surviving** | 88,049 | 0.42% |
+| **Dropped** | 6,766 | 0.03% |
+
+**Note:** While quality trimming was successful, the adapter clipping step returned a `FileNotFoundException`. However, based on initial FastQC analysis showing negligible adapter content, the impact on downstream polishing is expected to be minimal.
+
 
 
 ## Quality control post trimming
