@@ -81,8 +81,7 @@ Table 1. Trimming results summary
 | **Reverse Only Surviving** | 88,049 | 0.42% |
 | **Dropped** | 6,766 | 0.03% |
 
-**Note:** While quality trimming was successful, the adapter clipping step returned a `FileNotFoundException`. However, based on initial FastQC analysis showing negligible adapter content, the impact on downstream polishing is expected to be minimal.
-
+The result in Table 1 confirms the FastQC plots: the DNA reads are of high quality and only a small proportion of DNA was removed due to poor quality. While the trimming script using Trimmomatic was successful, the adapter clipping step was not performed due to an error. However, the impact of this issue was considered negligible as the FastQC analysis showed no adapter content (Figures 1a and 1c).
 
 
 ## Quality control post trimming
