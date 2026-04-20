@@ -19,7 +19,7 @@ There are four main types of data used for the bioinformatic work.
 Samples were collected from gametophyte stage of moss N. japonicum. 
 
 ## Analyses and softwares
-The bioinformatic analysis consists of six main steps, beginning with reads preprocessing. Quality control of the reads will be performed using FastQC while the short read preprocessing will be executed with Trimmomatic. The genome assembly starts with assembly of Nanopore reads using the Canu software. The assembly is then polished with Illumina reads using Pilon. In the fourth step, BUSCO and Quast are utilised to evaluate the assembly. BREAKER is then used for structural annotation, and EggNOGmapper for functional annotation. Finally, a differential expression analysis is carried out. This involves RNA-seq mapping with STAR and read counting with featureCounts. The expression analysis is then performed with DESeq2 software. 
+The bioinformatic analysis consists of six main steps, beginning with reads preprocessing. Quality control of the reads will be performed using FastQC while the short read preprocessing will be executed with Trimmomatic. The genome assembly starts with assembly of Nanopore reads using the Canu software. The assembly is then polished with Illumina reads using Pilon. In the fourth step, BUSCO and Quast are utilised to evaluate the assembly. BRAKER3 is then used for structural annotation, and EggNOGmapper for functional annotation. Finally, a differential expression analysis is carried out. This involves RNA-seq mapping with STAR and read counting with featureCounts. The expression analysis is then performed with DESeq2 software. 
 
 | Main step | Description | Softwares used |
 |-----------|-------------|----------------|
@@ -27,7 +27,7 @@ The bioinformatic analysis consists of six main steps, beginning with reads prep
 | 2: Genome assembly | Assemble genome from reads | Canu |
 | 3: Polish of assembly | Correct assembly errors | Pilon |
 | 4: Assembly evaluation | Assess assembly quality | BUSCO, Quast |
-| 5: Annotation | Identify genes and functions | BREAKER, EggNOGmapper |
+| 5: Annotation | Identify genes and functions | BRAKER3, EggNOGmapper |
 | 6: Expression analysis | Analyze gene expression | STAR, featureCounts, DESeq2 |
 
 The analyses using Canu, Pilon, BREAKER, EggNOGmapper, and featureCounts are expected to take several hours to run. These steps will therefore be performed long before their respective deadlines. 
