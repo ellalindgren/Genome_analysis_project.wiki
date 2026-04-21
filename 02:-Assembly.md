@@ -7,11 +7,10 @@ Results:
 
 Metric | Result
 -- | --
-Assembler | Canu (Long-read OLC)
 Total Contigs | 79
 Total Assembly Length | 11.43 Mbp
-Longest Contig | [Check your .report for "max" length]
+Number of repeats | 0 
 Unassembled Reads | 11.55 Mbp
 
-</body></html>
+
 
