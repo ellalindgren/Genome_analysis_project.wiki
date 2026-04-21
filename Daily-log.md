@@ -14,5 +14,6 @@
 
 20/4: Finished the assembly by doing the assembly evaluation. Pushed the work to Github. Started writing the scripts for the annotation. 
 
+21/4: Wrote and submitted annotation scripts. Continued writing in the wiki. 
 
 
