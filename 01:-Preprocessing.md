@@ -1,6 +1,6 @@
 # Preprocessing
 
-Before starting the project, the repository was structured into separate folders for code, analyses, and data. Raw data was accessed using softlinks to optimize storage. The project was integrated with GitHub for version control, and a .gitignore file was configured to exclude raw data and large files, ensuring the repository remained within GitHub’s storage constraints.
+Before starting the project, the repository was structured into separate folders for code, analyses, and data. Raw data was accessed using softlinks to optimize storage. The project was integrated with GitHub for version control, and a `.gitignore` file was configured to exclude raw data and large files, ensuring the repository remained within GitHub’s storage constraints.
 
 ## Quality control prior trimming
 Before using the data for analyses, it is recommended to asses its quality so that low-quality data or remaining adapters can be removed prior analysis. Thus, quality control of the Illumina and Hi-C chromosome 3 reads using the software FastQC was done. The report obtained from the FastQC analysis was analysed. 
