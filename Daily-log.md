@@ -16,4 +16,6 @@
 
 21/4: Wrote and submitted annotation scripts. Continued writing in the wiki. 
 
-22/4: Troubleshooted the star_mapping_all.sh script that failed. Continued writing in the wiki.  
+22/4: Troubleshooted the star_mapping_all.sh script that failed. Continued writing in the wiki. 
+
+23/4: Submitted a new script for star_mapping.all.sh with an increased number of cores. Continued writing the wiki.  
