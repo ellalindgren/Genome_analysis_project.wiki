@@ -1,7 +1,7 @@
 # Annotation
 After completing the assembly, the next step was to annotate the genome structurally and functionally, to determine the genomic location of the genes and their biological function. 
 
-## Structural annotation with BRAKER3
+## Structural annotation using BRAKER3
 The structural annotation was performed using BRAKER3, a pipeline that integrates genomic and RNA-seq data to generate high-quality gene structure annotations. 
 
 ### Repeat masking
@@ -13,8 +13,10 @@ Before running BRAKER3, transcriptomic evidence was prepared using HISAT2. A HIS
 ### BRAKER3 pipeline
 Once the input files to were generated, the BRAKER3 script was submitted as a batch job to the UPPMAX cluster. The BRAKER3 pipeline consists of three stages. First, GeneMark-ETP identifies initial gene structures by analyzing statistical patterns in the genomic sequence and RNA-seq. Then, AUGUSTUS is trained using the gene models produced by GeneMark. In this stage, the software "learns" the species-specific gene patterns of _N. japonicum_, such as splice site signals. In the final prediction, AUGUSTUS combines this gained knowledge with the RNA-seq and generates a `.gtf` file with the structural annotation.  
 
+## Functional annotation using EggNOGmapper
+The functional annotation was performed using EggNOGmapper, a tool that utilizes a precomputed database of orthology entries. This process compares the proteins predicted during structural annotation against genes from a common ancestor in other organisms (orthologs). The pipeline relies on the evolutionary principle that orthologous genes are highly likely to retain the same biological function across different species. 
 
-
-
-Functional: 
-- eggnogmapper
+To ensure high accuracy, EggNOGmapper was configured to use Hidden Markov models for its search algorithm.  The resulting output provides a functional profile for each predicted protein containing standard identifiers such as:
+* gene ontology (GO) terms that categorizes genes by biological process, molecular function and cellular components
+* KEGG (metabolic) pathways 
+* and COG/NOG categories that assigns genes to broad functional groups.  
