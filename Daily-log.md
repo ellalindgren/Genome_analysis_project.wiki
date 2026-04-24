@@ -19,3 +19,5 @@
 22/4: Troubleshooted the star_mapping_all.sh script that failed. Continued writing in the wiki. 
 
 23/4: Submitted a new script for star_mapping.all.sh with an increased number of cores. Continued writing the wiki.  
+
+24/4: I used Hisat2 for annotation indexing and mapping instead. Rewrote these scripts and submitted them. Wrote in the wiki. 
