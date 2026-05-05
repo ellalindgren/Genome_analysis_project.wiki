@@ -21,3 +21,9 @@
 23/4: Submitted a new script for star_mapping.all.sh with an increased number of cores and increased time. Continued writing the wiki.  
 
 24/4: Decided to use Hisat2 for indexing and mapping instead (prior to structural annotation) instead of STAR, so I rewrote the scripts and submitted them along with the BRAKER3 script for the annotation. Wrote in the wiki. 
+
+27/4: Wrote in the wiki. 
+
+4/5: Finished the annotation and started the read counting and expression analysis module. 
+
+5/5: Performed the read counting. 
