@@ -36,7 +36,7 @@ Once the input files to were generated, the BRAKER3 script was submitted as a ba
 ## Functional annotation using EggNOGmapper
 The functional annotation was performed using EggNOGmapper, a tool that utilizes a precomputed database of orthology entries. This process compares the proteins predicted during structural annotation against genes from a common ancestor in other organisms (orthologs). The pipeline relies on the evolutionary principle that orthologous genes are highly likely to retain the same biological function across different species. 
 
-To ensure high accuracy, EggNOGmapper was configured to use Hidden Markov models for its search algorithm.  The resulting output provides a functional profile for each predicted protein containing standard identifiers such as:
+To ensure high accuracy, EggNOGmapper was configured to use Diamond for its search algorithm. The resulting output provides a functional profile for each predicted protein containing standard identifiers such as:
 * gene ontology (GO) terms that categorizes genes by biological process, molecular function and cellular components
 * KEGG (metabolic) pathways 
 * and COG/NOG categories that assigns genes to broad functional groups.  
