@@ -18,7 +18,7 @@ Primary Repeat Type | Simple Repeats
 The article (source) reported that the _N. japonicum_ genome consisted of 34.74% repetitive elements. + here we have 1.09%, gene dense region or non fitting library or both?
 
 ### Transcriptomic HISAT2 mapping
-Before running BRAKER3, transcriptomic evidence was prepared using HISAT2. A HISAT2 index was built from the polished _N. japonicum_ chromosome 3 sequence. Then, raw RNA-seq reads (from one control and one heat-treated samples) were mapped against this genomic index. This alignment identify splice junctions (introns), which will inform BRAKER3 where genes actively are expressed. Alignments were finally sorted and merged into a single `.BAM` file. 
+Before running BRAKER3, transcriptomic evidence was prepared using HISAT2. A HISAT2 index was built from the polished _N. japonicum_ chromosome 3 sequence. Then, raw RNA-seq reads (from one control and one heat-treated samples) were mapped against this genomic index. This alignment identify splice junctions (introns), which will inform BRAKER3 where genes actively are expressed. Alignments were finally sorted and merged into a single `.bam` file. 
 
 
 Metric | Result
