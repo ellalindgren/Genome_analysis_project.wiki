@@ -27,3 +27,7 @@
 4/5: Finished the annotation and started the read counting and expression analysis module. 
 
 5/5: Performed the read counting. 
+
+7/5: Performed the differential expression analysis in R Studios. 
+
+8/5: Wrote in the wiki. 
