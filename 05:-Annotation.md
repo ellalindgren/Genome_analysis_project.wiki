@@ -54,6 +54,6 @@ Metric | Count
 -- | --
 Total unique annotated genes | 1661
 Annotation success rate | 71.7%
-
+success rate = annotated genes /no of genes in table 7 
 
 
