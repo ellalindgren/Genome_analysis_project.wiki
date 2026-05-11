@@ -26,7 +26,7 @@ The nonzero count means that out 1815 genes (out of 2315) had at least one read 
 
 Table 10. Genes ranked by Log2 fold change. 
 Gene ID | Log2 Fold Change | Adjusted p-value | Interpretation | EggNOG-mapper description
--- | -- | -- | --
+-- | -- | -- | -- | --
 g1103 | 10.71 | $2.09 \times 10^{-5}$ | Most massive induction | AMP-dependent synthetase
 g2059 | 7.93 | $2.01 \times 10^{-5}$ | High significance and high fold change | Not found
 g2253 | 7.66 | $4.53 \times 10^{-29}$ | Most statistically significant | Not found / 
