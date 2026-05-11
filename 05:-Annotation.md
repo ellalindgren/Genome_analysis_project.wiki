@@ -54,8 +54,8 @@ Metric | Count
 -- | --
 Total unique annotated genes | 1661
 Annotation success rate | 71.7%
+Top GO term | GO:0005575: Cellular component
+Top (known) COG category | O: Post-translational modification, protein turnover, chaperone
+Top KEGG pathway | K00430: Peroxidase
 
-
-success rate = annotated genes /no of genes in table 7 
-
-
+The functional annotation successfully assigned identities to 1,661 genes (Table 8), representing a 71.7% success rate. The remaining 654 genes are considered orphan genes or hypothetical proteins; these may represent proteins unique to _N. japonicum_ or novel genes not yet characterized in plant databases. The top functional hits, specifically COG Category O and Peroxidases (K00430), confirm that the annotation captured the molecular machinery essential for maintaining protein stability and managing oxidative stress—key components of the moss's physiological response to thermal shifts.
