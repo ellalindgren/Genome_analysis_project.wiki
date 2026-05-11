@@ -35,5 +35,5 @@ To identify the most critical components of the heat stress response, genes were
 
 Interestingly, genes g2059 and g2253 did not return hits during functional annotation. This lack of orthology suggests they may be novel stress-response genes or orphan genes unique to N. japonicum. These hypothetical proteins likely represent specialized evolutionary adaptations to thermal stress that are not yet characterized in standard plant databases, making them primary targets for future experimental validation.
 
-To visualize the relationship between the magnitude of change and statistical significance for all genes, a volcano plot was generated (Figure XXXX), clearly highlighting these top candidates. 
+To visualize the relationship between the magnitude of change and statistical significance for all genes, a volcano plot was generated (Figure XXXX), highlighting these top candidates. 
 
