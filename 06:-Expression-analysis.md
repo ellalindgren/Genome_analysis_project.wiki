@@ -31,7 +31,7 @@ g1103 | 10.71 | $2.09 \times 10^{-5}$ | Most massive induction | AMP-dependent s
 g2059 | 7.93 | $2.01 \times 10^{-5}$ | High significance and high fold change | Not found
 g2253 | 7.66 | $4.53 \times 10^{-29}$ | Most statistically significant | Not found 
 
-To identify the most critical components of the heat stress response, genes were ranked by their Log2 Fold change. The gene g1103 showed an Log2 fold change of 10.71 while g2253 showed the highest statistical significance of p_ajd=$4.53 \times 10^{-29}$, suggesting that these genes are fundamental for the survival of _N. japonicum_ during heat shock. 
+To identify the most critical components of the heat stress response, genes were ranked by their Log2 Fold change. The gene g1103 showed an Log2 fold change of 10.71 while g2253 showed the highest statistical significance of `p_ajd=4.53*10^(-29)`, suggesting that these genes are fundamental for the survival of _N. japonicum_ during heat shock. 
 
 Interestingly, genes g2059 and g2253 did not return hits during functional annotation. This lack of orthology suggests they may be novel stress-response genes or orphan genes unique to N. japonicum. These hypothetical proteins likely represent specialized evolutionary adaptations to thermal stress that are not yet characterized in standard plant databases, making them primary targets for future experimental validation.
 
