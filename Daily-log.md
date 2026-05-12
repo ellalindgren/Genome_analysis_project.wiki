@@ -31,3 +31,7 @@
 7/5: Performed the differential expression analysis in R Studios. 
 
 8/5: Wrote in the wiki. 
+
+11/5: Wrote in the wiki. 
+
+12/5: Wrote in the wiki. 
