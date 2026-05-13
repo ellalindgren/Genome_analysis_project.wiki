@@ -47,5 +47,5 @@ Interestingly, genes g2059 and g2253 did not return any hits during functional a
 
 The differential expression analysis also identifies genes that are significantly suppressed under heat stress, with the most extreme case being g641. This dramatic downregulation of genes like g641 reflects a metabolic shutdown, where non-essential processes are paused to save energy for more critical survival processes. g641 is functionally annotated as Early responsive to dehydration 4 (ERD4), a gene that is typically upregulated during drought. This finding suggests that heat stress i handled very differently from dehydration stress in this species of moss.
 
-### Summary
+## Summary
 To summarize, the expression analysis of chromosome 3 revealed a large transcriptional shift during heat shock, with 15% of expressed genes being upregulated and 15% downregulated. Under these conditions, the moss prioritizes substrate activation and hormonal control, evidenced by the massive induction of g1103 (AMP-dependent synthetase). This shift necessitates a metabolic trade-off, as seen in the dramatic downregulation of g641 (ERD4). Notably, the lack of functional orthology for the highly significant upregulated genes g2253 and g2059 identifies them as prime candidates for novel stress-response research and unique evolutionary adaptations in N. japonicum.
