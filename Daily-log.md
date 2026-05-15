@@ -37,3 +37,5 @@
 12/5: Wrote in the wiki. 
 
 13/5: Prepared the presentation and produced figures. 
+
+15/5: Prepared the presentation.
