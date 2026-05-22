@@ -6,7 +6,7 @@ Before starting the project, the repository was structured into separate folders
 Before using the data for analyses, it is recommended to asses its quality so that low-quality data or remaining adapters can be removed prior analysis. Thus, quality control of the Illumina and Hi-C chromosome 3 reads using the software FastQC was done. The report obtained from the FastQC analysis was analysed. 
 
 
-### Illumina reads
+### Quality control prior trimming
 <table>
   <tr>
     <td align="center">
@@ -34,37 +34,6 @@ Before using the data for analyses, it is recommended to asses its quality so th
 
 As seen in Figures 1a and 1c, the adapter content is almost at zero, indicating that reads are of high quality and of the reported size (150 bps. If the reads were shorter, the adapter content would show in the plot). Figures 1b and 1d show the per base sequence quality for read 1 (R1) and read 2 (R2). Both reads are of good quality, even though the quality decreases towards the end of the read. This pattern is however expected for Illumina reads, since errors are amplified along the sequence. Ideally, the Phred score on the y-axis should be greater than 28 (green area).
 
-
-### Hi-C reads
-
-<table>
-  <tr>
-    <td align="center">
-      <img width="500" alt="hic_R1_adapter" src="https://github.com/user-attachments/assets/d26a85fc-9d48-4c14-ae47-000d89e5fc2a" />
-      <br/><b>(a) Hi-C R1 adapter content</b>
-    </td>
-    <td align="center">
-      <img width="500" alt="hic_R1_perbase" src="https://github.com/user-attachments/assets/6066e7ad-4459-46b5-87ea-9d40939688e9"/>
-      <br/><b>(b) Hi-C R1 per base sequence quality </b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img width="500" alt="hic_R2_adapter" src="https://github.com/user-attachments/assets/3e2691e1-c86d-4634-aae6-80b64a91744a" />
-      <br/><b>(c) Hi-C R2 adapter content </b>
-    </td>
-    <td align="center">
-      <img width="500" alt="hic_R2_perbase" src="https://github.com/user-attachments/assets/01962661-1c22-40d3-8738-9c7fb7512020"/>
-      <br/><b>(d) Hi-C R2 per base sequence quality </b>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><i>Figure 2: Results from FastQC report of Hi-C reads.</i></p>
-
-The Hi-C reports showed great quality of the reads. The adapter content (Figure 2a and 2c is very low, and the per base sequence quality greater than 28 for both reads (Figure 2b and 2d). 
-
-Quality assessment of the Nanopore reads was executed using FastQC, but this job failed several times and no report was produced. This is however expected, since FastQC is an algorithm designed for short reads (Nanopore reads are long reads). Even if a report would have been produced, its reliability is uncertain if the algorithm is adapted for other applications. 
 
 ## Trimming
 Although the Illumina reads were of high quality from start, they were trimmed to remove lower-quality regions towards the end and possible adapter fragments. The trimming was done using the Trimmomatic software. 
