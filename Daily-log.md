@@ -39,3 +39,5 @@
 13/5: Prepared the presentation and produced figures. 
 
 15/5: Prepared the presentation.
+
+22/5: Finished the wiki. 
