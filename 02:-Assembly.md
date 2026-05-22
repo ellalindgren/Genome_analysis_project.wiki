@@ -19,7 +19,7 @@ Number of unresolved repeats | 0
 
 Table 2. shows that the assembly resulted in 79 contigs. While a single contiguous scaffold for each chromosome would be ideal, a fragmented "draft" assembly is expected when using raw long reads. It is important to clarify that the primary benefit of long reads is their length, which allows them to span complex repetitive regions that short reads cannot resolve.
 
-The total assembly length of 11.43 Mbp is consistent with biological expectations for _N. japonicum_. Given a reported total genome size of ~191.6 Mbp across 14 chromosomes (averaging ~13.7 Mbp per chromosome), our result validates that the majority of the genomic space was successfully captured (SOURCE)
+The total assembly length of 11.43 Mbp is consistent with biological expectations for _N. japonicum_. Given a reported total genome size of ~191.6 Mbp across 14 chromosomes (averaging ~13.7 Mbp per chromosome), our result validates that the majority of the genomic space was successfully captured.
 
 The 11.55 Mbp of unassembled reads is the most significant consequence of the genomeSize parameter error. The assembler likely categorized these reads as noise or excessive coverage for a 2.5 Mbp genome and excluded them from the final contigs. However, the report indicates 0 unresolved repeats, a very positive sign that the reads that were used successfully spanned the repetitive elements of the chromosome.
 
