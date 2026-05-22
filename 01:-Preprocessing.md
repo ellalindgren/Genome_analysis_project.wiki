@@ -5,8 +5,6 @@ Before starting the project, the repository was structured into separate folders
 ## Quality control prior trimming
 Before using the data for analyses, it is recommended to asses its quality so that low-quality data or remaining adapters can be removed prior analysis. Thus, quality control of the Illumina and Hi-C chromosome 3 reads using the software FastQC was done. The report obtained from the FastQC analysis was analysed. 
 
-
-### Quality control prior trimming
 <table>
   <tr>
     <td align="center">
