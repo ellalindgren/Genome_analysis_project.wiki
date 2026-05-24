@@ -15,7 +15,7 @@ Bases Masked | 126,507 bp
 Percentage Masked | 1.09%
 Primary Repeat Type | Simple Repeats 
 
-The article (source) reported that the _N. japonicum_ genome consisted of 34.74% repetitive elements. This is a lot greater than the observed masking rate of 1.09% (Table 5), possibly due to chromosome 3 being a more gene-dense region than the genome on average. All observed repeats were classified as simple repeats. These results are heavily dependent on the repeat library used ("land plants"), which might not have captured all species specific repeats for _N. japonicum_. 
+The article reported that the _N. japonicum_ genome consisted of 34.74% repetitive elements. This is a lot greater than the observed masking rate of 1.09% (Table 5), possibly due to chromosome 3 being a more gene-dense region than the genome on average. All observed repeats were classified as simple repeats. These results are heavily dependent on the repeat library used ("land plants"), which might not have captured all species specific repeats for _N. japonicum_. 
 
 ### Transcriptomic HISAT2 mapping
 Before running BRAKER3, transcriptomic evidence was prepared using HISAT2. A HISAT2 index was built from the polished _N. japonicum_ chromosome 3 sequence. Then, raw RNA-seq reads (from one control and one heat-treated sample) were mapped against this genomic index. This alignment identify splice junctions (introns), which will inform BRAKER3 where genes actively are expressed. Alignments were finally sorted and merged into a single `.bam` file. 
