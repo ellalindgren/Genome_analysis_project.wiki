@@ -28,8 +28,8 @@ Table 10. Results from differential expression analysis.
 Gene ID | log2​ Fold Change | Adjusted p-value | Direction | Functional Annotation (EggNOG)
 -- | -- | -- | -- | --
 g1103 | 10.71 | $2.09 \times 10^{-5}$ | Upregulated | AMP-dependent synthetase
-g2253 | 7.66 | $4.53 \times 10^{-29}$ | Upregulated | Not found (Novel Orphan Gene)
-g2059 | 7.93 | $2.01 \times 10^{-5}$ | Upregulated | Not found (Novel Orphan Gene)
+g2253 | 7.66 | $4.53 \times 10^{-29}$ | Upregulated | Not found 
+g2059 | 7.93 | $2.01 \times 10^{-5}$ | Upregulated | Not found
 g641 | -9.23 | $3.29 \times 10^{-4}$ | Downregulated | ERD4 (Early Responsive to Dehydration 4)
 
 Some of the most critical components of heat stress response genes are showed in Table 10. The gene g1103 showed an Log2 fold change of 10.71,  g2253 showed the highest statistical significance of `p_ajd=4.53*10^(-29)`, and gene g2059 obtained both a high Log2 fold change and adjusted p-value. This suggests that these genes are fundamental for the survival of _N. japonicum_ during heat shock. The most downregulated gene was g641, indicating that its function is not prioritised during heat shock. 
@@ -43,9 +43,9 @@ To visualize the relationship between the magnitude of change and statistical si
 ### Biological interpretation
 The gene g1103 exhibited the highest magnitude of upregulation on chromosome 3. Functional annotation identified it as AMP-dependent synthetase, which is a large enzyme family involved in substrate activation and hormonal control. This enzymes massive induction indicates that the moss is shifting its chemical resources toward the production of protective synthetase-driven compounds during a heat shock. 
 
-Interestingly, genes g2059 and g2253 did not return any hits during functional annotation. This lack of orthology suggests they may be novel stress-response genes or orphan genes unique to _N. japonicum_. These hypothetical proteins likely represent specialised evolutionary adaptations to thermal stress that are not yet characterised in standard plant databases, making them primary targets for future experimental validation.
+Interestingly, genes g2059 and g2253 did not return any hits during functional annotation. This lack of orthology suggests they may be novel stress-response genes or orphan genes unique to _N. japonicum_, or errors. These hypothetical proteins likely represent specialised evolutionary adaptations to thermal stress that are not yet characterised in standard plant databases, making them primary targets for future experimental validation.
 
-The differential expression analysis also identifies genes that are significantly suppressed under heat stress, with the most extreme case being g641. This dramatic downregulation of genes like g641 reflects a metabolic shutdown, where non-essential processes are paused to save energy for more critical survival processes. g641 is functionally annotated as Early responsive to dehydration 4 (ERD4), a gene that is typically upregulated during drought. This finding suggests that heat stress i handled very differently from dehydration stress in this species of moss.
+The differential expression analysis also identifies genes that are significantly suppressed under heat stress, with the most extreme case being g641. This dramatic downregulation of genes like g641 can reflect a metabolic shutdown, where non-essential processes are paused to save energy for more critical survival processes. g641 is functionally annotated as Early responsive to dehydration 4 (ERD4), a gene that is typically upregulated during drought. This finding suggests that heat stress i handled very differently from dehydration stress in this species of moss.
 
 ## Summary
 To summarize, the expression analysis of chromosome 3 revealed a large transcriptional shift during heat shock, with 15% of expressed genes being upregulated and 15% downregulated. Under these conditions, the moss prioritizes substrate activation and hormonal control, evidenced by the massive induction of g1103 (AMP-dependent synthetase). This shift necessitates a metabolic trade-off, as seen in the dramatic downregulation of g641 (ERD4). Notably, the lack of functional orthology for the highly significant upregulated genes g2253 and g2059 identifies them as prime candidates for novel stress-response research and unique evolutionary adaptations in N. japonicum.
